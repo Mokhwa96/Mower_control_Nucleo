@@ -1,0 +1,21 @@
+# Build outputs
+Debug/
+Release/
+
+# IDE/system
+*.launch
+*.o
+*.d
+*.su
+*.cyclo
+*.map
+*.list
+*.elf
+*.bin
+*.hex
+.DS_Store
+Thumbs.db
+
+# Workspace metadata (keep if needed)
+.cubeide/
+
